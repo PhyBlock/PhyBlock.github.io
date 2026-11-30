@@ -278,7 +278,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-title">
-      <span class="eyebrow">Benchmark · 3D block assembly · v2.0</span>
+      <span class="eyebrow">NeurIPS 2025 · Benchmark · 3D block assembly · v2.0</span>
       <h1>PhyBlock <span class="two">2.0</span></h1>
       <p class="paper-title">A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly</p>
       <p class="lede">PhyBlock asked vision-language models to plan block structures. PhyBlock 2.0 asks a robot to build them: 387 assembly tasks in robosuite and MuJoCo, with goal structures of 2 to 22 blocks.</p>
@@ -295,7 +295,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="links">
         <a class="btn primary" href="https://arxiv.org/abs/2506.08708">
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.5h5.5L12.5 4.5V14.5H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M6 8h4.5M6 10.5h4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-          Paper (arXiv)
+          Paper (NeurIPS 2025)
         </a>
         <span class="btn soon" title="The PhyBlock 2.0 code release is being prepared">
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5.5 4.5 2 8l3.5 3.5M10.5 4.5 14 8l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -331,6 +331,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <span class="eyebrow">News</span>
       <ul>
         <li><time datetime="2026-11">2026 · Nov</time><span><b>PhyBlock 2.0.</b> The assembly task is now a robot manipulation benchmark (robosuite 1.4 + MuJoCo 3, LIBERO-style suites). Code and task data release coming soon.</span></li>
+        <li><time datetime="2025-09">2025</time><span>PhyBlock is accepted at <b>NeurIPS 2025</b>.</span></li>
         <li><time datetime="2025-06">2025 · Jun</time><span>PhyBlock paper released on <a href="https://arxiv.org/abs/2506.08708">arXiv</a>, with the <a href="https://huggingface.co/datasets/PhyBlock/PhyBlock_Benchmark">benchmark data</a> and <a href="https://github.com/PhyBlock/PhyBlock">evaluation code</a>.</span></li>
       </ul>
     </div>
@@ -585,14 +586,11 @@ print(env.check_success(), info["progress"])</pre>
     </div>
     <div class="codeblock">
       <div class="bar"><span>bibtex</span><button class="copy" type="button" id="copy-bib" data-target="bib">Copy</button></div>
-<pre id="bib">@misc{ma2025phyblockprogressivebenchmarkphysical,
-  title         = {PhyBlock: A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly},
-  author        = {Liang Ma and Jiajun Wen and Min Lin and Rongtao Xu and Xiwen Liang and Bingqian Lin and Jun Ma and Yongxin Wang and Ziming Wei and Haokun Lin and Mingfei Han and Meng Cao and Bokui Chen and Ivan Laptev and Xiaodan Liang},
-  year          = {2025},
-  eprint        = {2506.08708},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.RO},
-  url           = {https://arxiv.org/abs/2506.08708}
+<pre id="bib">@article{ma2025phyblock,
+  title   = {PhyBlock: A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly},
+  author  = {Ma, Liang and Wen, Jiajun and Lin, Min and Xu, Rongtao and Liang, Xiwen and Lin, Bingqian and Ma, Jun and Wang, Yongxin and Wei, Ziming and Lin, Haokun and others},
+  journal = {NeurIPS},
+  year    = {2025}
 }</pre>
     </div>
   </div>
